@@ -1,7 +1,6 @@
 import React from 'react';
 import { getWhatsAppUrl, STUDIO_CONFIG } from '../data/studioConfig';
 import {
-  ApertureIcon,
   ArrowUpIcon,
   InstagramIcon,
   MailIcon,
@@ -29,16 +28,15 @@ export default function Footer({ onNavigate }) {
           <div>
             <a
               href="#home"
-              className="brand-link"
+              className="brand-link footer-logo-link"
               onClick={(e) => handleLinkClick(e, 'home')}
+              aria-label={`${STUDIO_CONFIG.brandName} — Back to top`}
             >
-              <span className="brand-mark">
-                <ApertureIcon size={20} />
-              </span>
-              <span className="brand-text">
-                <span className="brand-name">{STUDIO_CONFIG.shortName}</span>
-                <span className="brand-sub">{STUDIO_CONFIG.brandSubtitle}</span>
-              </span>
+              <img
+                src="/images/logo.jpg"
+                alt="Keerthana Photography — Capture Memories Forever"
+                className="footer-logo-img"
+              />
             </a>
 
             <p className="footer-tagline">&ldquo;{STUDIO_CONFIG.tagline}&rdquo;</p>

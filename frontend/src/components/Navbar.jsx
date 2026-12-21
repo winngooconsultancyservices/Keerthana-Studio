@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { STUDIO_CONFIG } from '../data/studioConfig';
-import { ApertureIcon, ArrowRightIcon, CloseIcon, MenuIcon } from './Icons';
+import { ArrowRightIcon, CloseIcon, MenuIcon } from './Icons';
 
 const NAV_ITEMS = [
   { id: 'home', label: 'Home' },
@@ -78,17 +78,15 @@ export default function Navbar({ activeSection, onNavigate }) {
         <div className="container navbar-inner">
           <a
             href="#home"
-            className="brand-link"
+            className="brand-link brand-logo-link"
             onClick={(e) => handleNavClick(e, 'home')}
             aria-label={`${STUDIO_CONFIG.brandName} — Back to top`}
           >
-            <span className="brand-mark">
-              <ApertureIcon size={18} />
-            </span>
-            <span className="brand-text">
-              <span className="brand-name">{STUDIO_CONFIG.shortName}</span>
-              <span className="brand-sub">{STUDIO_CONFIG.brandSubtitle}</span>
-            </span>
+            <img
+              src="/images/logo.jpg"
+              alt="Keerthana Photography — Capture Memories Forever"
+              className="brand-logo-img"
+            />
           </a>
 
           <nav className="nav-pill-shell" aria-label="Primary Navigation">
