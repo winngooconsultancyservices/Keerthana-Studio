@@ -83,7 +83,7 @@ export default function Navbar({ activeSection, onNavigate }) {
             aria-label={`${STUDIO_CONFIG.brandName} — Back to top`}
           >
             <img
-              src="/images/logo.jpg"
+              src="/images/logo-transparent.png"
               alt="Keerthana Photography — Capture Memories Forever"
               className="brand-logo-img"
             />

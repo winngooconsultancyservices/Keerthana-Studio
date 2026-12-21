@@ -349,40 +349,41 @@ ol {
 }
 
 .navbar .brand-link {
-  padding: 0.3rem 0.72rem;
-  border-radius: 14px;
-  background-color: #fbf8f3;
-  border: 1px solid rgba(255, 255, 255, 0.85);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.36);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast),
-    opacity 280ms var(--ease-out), transform 280ms var(--ease-out), visibility 280ms var(--ease-out);
+  padding: 0;
+  border-radius: 0;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  transition: opacity 280ms var(--ease-out), transform 280ms var(--ease-out),
+    visibility 280ms var(--ease-out);
 }
 
 .navbar .brand-link:hover {
-  border-color: #ff6b1a;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+  transform: scale(1.03);
 }
 
 .brand-logo-img {
-  height: 44px;
+  height: 68px;
   width: auto;
   display: block;
   object-fit: contain;
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.55));
 }
 
 .footer-logo-link {
   display: inline-flex;
-  padding: 0.45rem 0.9rem;
-  border-radius: 12px;
-  background-color: #fbf8f3;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
 }
 
 .footer-logo-img {
-  height: 58px;
+  height: 88px;
   width: auto;
   display: block;
   object-fit: contain;
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.4));
 }
 
 .navbar.scrolled .brand-link {

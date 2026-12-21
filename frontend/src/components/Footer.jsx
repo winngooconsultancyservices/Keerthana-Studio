@@ -33,7 +33,7 @@ export default function Footer({ onNavigate }) {
               aria-label={`${STUDIO_CONFIG.brandName} — Back to top`}
             >
               <img
-                src="/images/logo.jpg"
+                src="/images/logo-transparent.png"
                 alt="Keerthana Photography — Capture Memories Forever"
                 className="footer-logo-img"
               />
