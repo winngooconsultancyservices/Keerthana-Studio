@@ -10,11 +10,17 @@ export default function Hero({ onNavigate }) {
 
   return (
     <section id="home" className="hero" aria-label="Introduction">
-      {/* Right-aligned full-bleed background portrait seamlessly faded into dark void */}
+      {/* Continuous full-bleed hero backdrop: soft ambient bokeh merging seamlessly into crisp right-side portrait */}
       <div className="hero-bg-right" aria-hidden="true">
         <img
           src="/images/hero-featured.jpg"
+          alt=""
+          className="hero-bg-ambient"
+        />
+        <img
+          src="/images/hero-featured.jpg"
           alt="Featured portrait by Keerthana Photography"
+          className="hero-bg-portrait"
           fetchPriority="high"
         />
       </div>

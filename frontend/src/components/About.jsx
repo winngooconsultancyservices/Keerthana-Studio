@@ -1,27 +1,6 @@
 import React from 'react';
 import { useReveal } from '../hooks/useReveal';
-import { ArrowRightIcon, CameraIcon, HeartIcon, SparkleIcon } from './Icons';
-
-const APPROACH_PILLARS = [
-  {
-    icon: HeartIcon,
-    title: 'Emotion-First Storytelling',
-    description:
-      'We anticipate quiet glances, heartfelt embraces, and unscripted joy so every gallery feels deeply personal and alive.',
-  },
-  {
-    icon: CameraIcon,
-    title: 'Editorial Art Direction',
-    description:
-      'Thoughtful composition, flattering natural light, and calm guidance help you feel effortless and confident in front of the lens.',
-  },
-  {
-    icon: SparkleIcon,
-    title: 'Timeless Hand-Crafted Finish',
-    description:
-      'Every photograph is individually curated and color-graded for rich, enduring warmth that stays classic for generations.',
-  },
-];
+import { ArrowRightIcon } from './Icons';
 
 export default function About({ onNavigate }) {
   const [mediaRef, mediaVisible] = useReveal();
@@ -39,13 +18,13 @@ export default function About({ onNavigate }) {
             <div className="about-photo-wrap">
               <img
                 src="/images/about-photographer.jpg"
-                alt="Lead photographer holding a full-frame camera inside a sunlit photography studio"
+                alt="Lead photographer holding a full-frame camera at Keerthana Studio"
                 loading="lazy"
               />
             </div>
             <div className="about-caption-badge">
-              <strong>Keerthana Photography</strong>
-              <span>Editorial &amp; Fine-Art Studio</span>
+              <strong>Keerthana Studio</strong>
+              <span>Thirukkadaiyur</span>
             </div>
           </div>
 
@@ -55,38 +34,35 @@ export default function About({ onNavigate }) {
           >
             <p className="section-kicker">About The Studio</p>
             <h2 id="about-heading" className="section-title">
-              Behind the Lens
+              About Keerthana Studio
             </h2>
 
             <p className="about-lead">
-              We believe every moment has a story worth capturing. Our passion for photography
-              goes beyond taking pictures; we focus on capturing emotions, genuine expressions,
-              and meaningful moments. With creativity and attention to detail, we turn special
-              occasions into memories that last forever.
+              At Keerthana Studio, we believe every moment holds a beautiful story worth
+              capturing. Located in Thirukkadaiyur, we are passionate about turning life&apos;s
+              special occasions into timeless memories through creative photography and videography.
             </p>
 
             <p className="about-body">
-              Whether documenting an intimate portrait session or a vibrant multi-day wedding
-              celebration, our approach blends gentle direction with observant documentary craft—
-              giving you space to stay fully present while we preserve every meaningful frame.
+              From wedding celebrations and candid moments to portrait sessions, maternity
+              photography, and special family occasions, we focus on capturing genuine emotions,
+              beautiful expressions, and unforgettable experiences.
             </p>
 
-            <div className="approach-list">
-              {APPROACH_PILLARS.map((pillar) => {
-                const IconComponent = pillar.icon;
-                return (
-                  <div className="approach-item" key={pillar.title}>
-                    <span className="approach-icon">
-                      <IconComponent size={19} />
-                    </span>
-                    <div>
-                      <h3>{pillar.title}</h3>
-                      <p>{pillar.description}</p>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+            <p className="about-body">
+              Our approach combines creativity, attention to detail, and a passion for storytelling
+              to deliver photographs and videos that you will cherish for a lifetime. We also offer
+              customized photography solutions and album designs to make every memory truly special.
+            </p>
+
+            <p className="about-body">
+              At Keerthana Studio, we don&apos;t just capture pictures; we preserve emotions,
+              celebrate relationships, and create memories that last forever.
+            </p>
+
+            <p className="about-closing-tagline">
+              Keerthana Studio &ndash; Every Moment Deserves to Be Remembered.
+            </p>
 
             <a
               href="#services"
